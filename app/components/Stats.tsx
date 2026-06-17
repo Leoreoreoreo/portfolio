@@ -3,9 +3,9 @@
 import { useEffect, useRef, useState } from "react";
 
 const STATS = [
-  { value: 600, suffix: "+", label: "有声书校对" },
-  { value: 7500, suffix: "+", label: "小时内容打磨" },
-  { value: 5, suffix: " 年+", label: "行业经验" },
+  { value: 600, suffix: "+", label: "audiobooks QC'd" },
+  { value: 7500, suffix: "+", label: "hours of audio" },
+  { value: 5, suffix: "+ yrs", label: "production & dev" },
 ];
 
 // 滚动进入视口时，数字从 0 累加到目标值。

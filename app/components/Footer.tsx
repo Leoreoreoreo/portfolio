@@ -11,9 +11,9 @@ export default function Footer() {
       >
         <div className="relative z-[1]">
           <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-            <Words text="想聊聊？" />
+            <Words text="Let's talk" />
           </h2>
-          <p className="mt-2 text-[var(--fg-dim)]">有合作、招聘，或者只是想打个招呼，都欢迎。</p>
+          <p className="mt-2 text-[var(--fg-dim)]">Open to engineering roles, collaboration, or just a hello.</p>
         </div>
 
         <div className="relative z-[1] flex flex-wrap items-center gap-3">
@@ -21,7 +21,7 @@ export default function Footer() {
             {site.email}
           </a>
           {site.socials
-            .filter((s) => s.label !== "邮箱")
+            .filter((s) => s.label !== "Email")
             .map((s) => (
               <a key={s.label} href={s.href} target="_blank" rel="noreferrer" className="btn btn-ghost">
                 {s.label} <ArrowUpRight width={15} height={15} />
@@ -31,7 +31,7 @@ export default function Footer() {
       </div>
 
       <p className="mt-8 text-center text-sm text-[var(--fg-faint)]">
-        © {site.year} {site.name} · 用 Next.js + Tailwind 构建
+        © {site.year} {site.name} · Built with Next.js + Tailwind
       </p>
     </footer>
   );

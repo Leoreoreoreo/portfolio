@@ -86,7 +86,7 @@ export default function Nav() {
           <div className="flex items-center gap-1">
             <ThemeToggle />
             <a href="#contact" data-magnetic="0.3" className="btn btn-primary h-9 text-sm">
-              联系我 <ArrowUpRight width={16} height={16} />
+              Contact <ArrowUpRight width={16} height={16} />
             </a>
           </div>
         </nav>

@@ -38,7 +38,7 @@ export default function PreviewModal({
       className="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-6"
       role="dialog"
       aria-modal="true"
-      aria-label={`${project.title} 实时预览`}
+      aria-label={`${project.title} live preview`}
     >
       <div className="absolute inset-0 bg-black/55 backdrop-blur-md" onClick={onClose} />
 
@@ -59,7 +59,7 @@ export default function PreviewModal({
                 className={`flex h-8 w-9 items-center justify-center rounded-full transition-colors ${
                   device === "desktop" ? "bg-white/15 text-white" : "text-[var(--fg-dim)]"
                 }`}
-                aria-label="桌面视图"
+                aria-label="Desktop view"
               >
                 <Monitor width={16} height={16} />
               </button>
@@ -68,7 +68,7 @@ export default function PreviewModal({
                 className={`flex h-8 w-9 items-center justify-center rounded-full transition-colors ${
                   device === "mobile" ? "bg-white/15 text-white" : "text-[var(--fg-dim)]"
                 }`}
-                aria-label="移动视图"
+                aria-label="Mobile view"
               >
                 <Smartphone width={16} height={16} />
               </button>
@@ -80,12 +80,12 @@ export default function PreviewModal({
               rel="noreferrer"
               className="btn btn-ghost h-9 text-sm"
             >
-              新标签打开 <ArrowUpRight width={15} height={15} />
+              Open <ArrowUpRight width={15} height={15} />
             </a>
             <button
               onClick={onClose}
               className="flex h-9 w-9 items-center justify-center rounded-full bg-white/5 text-[var(--fg-dim)] transition-colors hover:bg-white/15 hover:text-white"
-              aria-label="关闭预览"
+              aria-label="Close preview"
             >
               <Close width={18} height={18} />
             </button>
@@ -98,7 +98,7 @@ export default function PreviewModal({
             <div className="absolute inset-0 z-10 grid place-items-center text-[var(--fg-dim)]">
               <div className="flex flex-col items-center gap-3">
                 <span className="h-7 w-7 animate-spin rounded-full border-2 border-white/20 border-t-[var(--accent)]" />
-                正在加载预览…
+                Loading preview…
               </div>
             </div>
           )}
@@ -120,7 +120,7 @@ export default function PreviewModal({
           </div>
 
           <p className="pointer-events-none absolute inset-x-0 bottom-0 px-4 py-2 text-center text-xs text-[var(--fg-faint)]">
-            若预览为空白，可能该站点设置了禁止被嵌入（X-Frame-Options）。
+            If the preview is blank, the site likely blocks embedding (X-Frame-Options).
           </p>
         </div>
       </div>

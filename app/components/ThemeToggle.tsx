@@ -25,8 +25,8 @@ export default function ThemeToggle() {
   return (
     <button
       onClick={toggle}
-      aria-label="切换深浅色"
-      title="切换深浅色"
+      aria-label="Toggle theme"
+      title="Toggle theme"
       className="flex h-9 w-9 items-center justify-center rounded-full text-[var(--fg-dim)] transition-colors hover:bg-white/10 hover:text-[var(--fg)]"
     >
       {theme === "dark" ? <Sun width={18} height={18} /> : <Moon width={18} height={18} />}

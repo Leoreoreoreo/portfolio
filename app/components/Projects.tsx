@@ -16,9 +16,11 @@ export default function Projects() {
       <Reveal>
         <header className="mb-10">
           <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-            <Words text="作品" />
+            <Words text="Work" />
           </h2>
-          <p className="mt-2 text-[var(--fg-dim)]">几个代表作 —— 有线上版本的可在站内预览，其余附源码链接。</p>
+          <p className="mt-2 text-[var(--fg-dim)]">
+            A few highlights — ones with a live version preview in-page; the rest link to source.
+          </p>
         </header>
       </Reveal>
 
