@@ -1,5 +1,5 @@
 import { site } from "../data/site";
-import { ArrowRight, ArrowUpRight, Sparkles } from "./icons";
+import { ArrowRight, ArrowUpRight, Download, Sparkles } from "./icons";
 
 export default function Hero() {
   const github = site.socials.find((s) => s.label === "GitHub")?.href ?? "#";
@@ -23,6 +23,9 @@ export default function Hero() {
       <div className="mt-9 flex flex-wrap gap-3">
         <a href="#work" data-magnetic="0.3" className="btn btn-primary">
           View work <ArrowRight width={18} height={18} />
+        </a>
+        <a href="/Leo_Zhang_CV.pdf" download data-magnetic="0.3" className="btn btn-ghost">
+          Download CV <Download width={16} height={16} />
         </a>
         <a href={github} target="_blank" rel="noreferrer" data-magnetic="0.3" className="btn btn-ghost">
           GitHub <ArrowUpRight width={16} height={16} />
