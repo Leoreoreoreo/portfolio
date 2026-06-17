@@ -3,7 +3,7 @@ export const site = {
   name: "Leo Zhang",
   role: "Software Engineer · C# / .NET · Python automation",
   tagline:
-    "Software engineer working end-to-end in C# / .NET and Python. Five years in audiobook production taught me to make the tedious, error-prone work reliable — so I automated it, then went all in on engineering.",
+    "Five years in audiobook production taught me to make tedious, error-prone work reliable — so I automated it, then went all in on engineering, with AI as a development partner.",
   email: "jinluezhang@gmail.com",
   year: "2026",
   nav: [

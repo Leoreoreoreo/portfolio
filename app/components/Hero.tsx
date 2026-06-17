@@ -10,13 +10,15 @@ export default function Hero() {
         <Sparkles width={14} height={14} /> Open to work
       </span>
 
-      <h1 className="max-w-3xl text-balance text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
+      <h1 className="text-balance text-5xl font-semibold leading-[1.05] tracking-tight sm:text-7xl">
         Hi, I&apos;m <span className="text-gradient">{site.name}</span>.
-        <br />
-        <span className="text-[var(--fg-dim)]">{site.role}</span>
       </h1>
 
-      <p className="mt-6 max-w-xl text-lg leading-8 text-[var(--fg-dim)]">{site.tagline}</p>
+      <p className="mt-5 text-pretty text-xl font-medium tracking-tight text-[var(--fg-dim)] sm:text-2xl">
+        {site.role}
+      </p>
+
+      <p className="mt-5 max-w-xl text-lg leading-8 text-[var(--fg-dim)]">{site.tagline}</p>
 
       <div className="mt-9 flex flex-wrap gap-3">
         <a href="#work" data-magnetic="0.3" className="btn btn-primary">
