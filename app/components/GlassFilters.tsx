@@ -1,6 +1,6 @@
-// 真·液态玻璃的核心：一个 SVG 位移滤镜。
-// 通过 backdrop-filter: url(#liquid-glass) 折射玻璃背后的内容（Chromium 渲染最佳）。
-// feTurbulence 生成柔和噪声 → 作为 feDisplacementMap 的位移源 → 扭曲背景像素。
+// Core of the liquid glass: a single SVG displacement filter.
+// backdrop-filter: url(#liquid-glass) refracts whatever sits behind the glass (best in Chromium).
+// feTurbulence makes soft noise → used as the displacement source for feDisplacementMap → warps the backdrop.
 export default function GlassFilters() {
   return (
     <svg aria-hidden="true" width="0" height="0" style={{ position: "absolute" }}>

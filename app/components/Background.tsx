@@ -2,13 +2,13 @@
 
 import { useEffect, useRef } from "react";
 
-// 动态背景：彩色光斑（CSS 漂浮）+ 指针/滚动视差 + 漂浮粒子（canvas）。
-// 全部尊重 prefers-reduced-motion，并随主题切换粒子配色。
+// Dynamic background: colour orbs (CSS float) + pointer/scroll parallax + drifting particles (canvas).
+// All respect prefers-reduced-motion; particle colour follows the active theme.
 export default function Background() {
   const parallaxRef = useRef<HTMLDivElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
 
-  // 视差：光斑随指针轻微平移、随滚动上浮
+  // Parallax: orbs drift slightly with the pointer and rise on scroll
   useEffect(() => {
     const layer = parallaxRef.current;
     if (!layer) return;
@@ -43,7 +43,7 @@ export default function Background() {
     };
   }, []);
 
-  // 粒子
+  // Particles
   useEffect(() => {
     const canvas = canvasRef.current;
     if (!canvas) return;
@@ -57,7 +57,7 @@ export default function Background() {
     type P = { x: number; y: number; r: number; vx: number; vy: number; a: number };
     let particles: P[] = [];
 
-    // 预渲染柔光点 sprite（深/浅两种配色），drawImage 比逐帧 shadowBlur 快得多
+    // Pre-render a soft-dot sprite (dark/light variants); drawImage is far cheaper than per-frame shadowBlur
     const makeSprite = (color: string) => {
       const s = document.createElement("canvas");
       const size = 64;

@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 /* ============================================================
-   设计令牌 · 蓝色 Liquid Glass
+   Design tokens · blue Liquid Glass
    ============================================================ */
 :root {
   --bg: #060a17;
@@ -10,11 +10,11 @@
   --fg-dim: rgba(234, 240, 255, 0.62);
   --fg-faint: rgba(234, 240, 255, 0.4);
 
-  --accent: #4f8cff; /* 主蓝 */
-  --accent-2: #22d3ee; /* 青 */
-  --accent-3: #7c6bff; /* 靛 */
+  --accent: #4f8cff; /* primary blue */
+  --accent-2: #22d3ee; /* cyan */
+  --accent-3: #7c6bff; /* indigo */
 
-  /* 玻璃 */
+  /* glass */
   --glass: rgba(255, 255, 255, 0.06);
   --glass-strong: rgba(255, 255, 255, 0.1);
   --glass-border: rgba(255, 255, 255, 0.14);
@@ -30,7 +30,7 @@
   --shadow-lg: 0 30px 80px -24px rgba(2, 8, 28, 0.85);
 }
 
-/* 浅色主题：明亮渐变背景 + 白色磨砂玻璃 + 深色文字 */
+/* Light theme: bright gradient background + white frosted glass + dark text */
 [data-theme="light"] {
   --bg: #eef2fb;
   --bg-soft: #ffffff;
@@ -58,7 +58,7 @@
 }
 
 /* ============================================================
-   基础
+   Base
    ============================================================ */
 html {
   scroll-behavior: smooth;
@@ -78,7 +78,7 @@ body {
 }
 
 /* ============================================================
-   背景 · 蓝色光斑
+   Background · blue orbs
    ============================================================ */
 .bg-canvas {
   position: fixed;
@@ -90,7 +90,7 @@ body {
     radial-gradient(900px 680px at 102% 4%, #0b2660 0%, transparent 52%),
     linear-gradient(180deg, #070c1d 0%, #05080f 100%);
 }
-/* 视差层（由 Background 组件用指针/滚动驱动）与粒子层 */
+/* Parallax layer (driven by the Background component via pointer/scroll) + particle layer */
 .bg-parallax {
   position: absolute;
   inset: -5%;
@@ -185,7 +185,7 @@ body {
 }
 
 /* ============================================================
-   玻璃表面
+   Glass surfaces
    ============================================================ */
 .glass {
   position: relative;
@@ -202,14 +202,14 @@ body {
   background: var(--glass-strong);
   border-color: var(--glass-border-strong);
 }
-/* 顶部高光描边 */
+/* Top highlight border */
 .glass::after {
   content: "";
   position: absolute;
   inset: 0;
   border-radius: inherit;
   padding: 1px;
-  /* Apple 风格高光边：以白色高光为主，仅留极淡的冷暖色散 */
+  /* Apple-style highlight edge: mostly white, with only a faint warm/cool dispersion */
   background: linear-gradient(135deg, rgba(255, 140, 160, 0.22), var(--glass-highlight) 48%, rgba(140, 190, 255, 0.22));
   -webkit-mask:
     linear-gradient(#000 0 0) content-box,
@@ -220,8 +220,8 @@ body {
   pointer-events: none;
 }
 
-/* 真·液态玻璃：SVG 位移滤镜折射背景内容（Chromium 最佳；
-   不支持的浏览器跳过此块，自动回退到上面的磨砂玻璃） */
+/* True liquid glass: an SVG displacement filter refracts the backdrop (best in Chromium;
+   unsupported browsers skip this block and fall back to the frosted glass above). */
 @supports (backdrop-filter: url("#liquid-glass")) or
   (-webkit-backdrop-filter: url("#liquid-glass")) {
   .liquid {
@@ -231,7 +231,7 @@ body {
 }
 
 /* ============================================================
-   卡片 · 指针 3D 倾斜 + 跟随高光
+   Cards · pointer 3D tilt + glare that follows the cursor
    ============================================================ */
 .card {
   border-radius: var(--radius);
@@ -269,7 +269,7 @@ body {
 }
 
 /* ============================================================
-   按钮 / 标签
+   Buttons / chips
    ============================================================ */
 .btn {
   display: inline-flex;
@@ -297,7 +297,7 @@ body {
   box-shadow: 0 12px 30px -6px color-mix(in oklab, var(--accent) 75%, transparent);
   transform: translateY(-1px);
 }
-/* 流光扫过 */
+/* Sheen sweep */
 .btn-primary::after {
   content: "";
   position: absolute;
@@ -336,7 +336,7 @@ body {
 }
 
 /* ============================================================
-   入场动画 / 滚动条
+   Entrance animation / scrollbar
    ============================================================ */
 @keyframes fadeUp {
   from { opacity: 0; transform: translateY(16px); }
@@ -344,7 +344,7 @@ body {
 }
 .reveal { animation: fadeUp 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 
-/* 渐变流动文字（Hero 名字） */
+/* Animated gradient text (hero name) */
 .text-gradient {
   background: linear-gradient(100deg, var(--accent), var(--accent-2), var(--accent-3), var(--accent));
   background-size: 300% 100%;
@@ -358,7 +358,7 @@ body {
   50% { background-position: 100% 50%; }
 }
 
-/* 顶部滚动进度条 */
+/* Top scroll-progress bar */
 .scroll-progress {
   position: fixed;
   top: 0;
@@ -370,18 +370,18 @@ body {
   box-shadow: 0 0 12px color-mix(in oklab, var(--accent) 70%, transparent);
 }
 
-/* 滚动进入视口时淡入上浮（由 Reveal 组件切换 .is-in） */
+/* Fade/rise in when scrolled into view (Reveal toggles .is-in) */
 .reveal-on-scroll {
   transition:
     opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
     transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-/* 仅在 JS 可用时隐藏（无 JS → 内容直接可见，不依赖脚本） */
+/* Hide only when JS is available (no JS → content stays visible, no script dependency) */
 .js .reveal-on-scroll {
   opacity: 0;
   transform: translateY(22px);
 }
-/* 卡片 3D 翻入 */
+/* Card 3D flip-in */
 .js .reveal-on-scroll.flip {
   transform: perspective(1200px) rotateX(12deg) translateY(26px);
   transform-origin: 50% 100%;
@@ -393,7 +393,7 @@ body {
   transform: none;
 }
 
-/* 逐字揭示（Words 组件） */
+/* Per-character reveal (Words component) */
 .words .word {
   display: inline-block;
   transition:
@@ -421,7 +421,7 @@ body {
   background-clip: padding-box;
 }
 
-/* 点击涟漪 */
+/* Click ripple */
 .click-ripple {
   position: fixed;
   width: 14px;
@@ -438,7 +438,7 @@ body {
   to { opacity: 0; transform: scale(7); }
 }
 
-/* 区块聚光灯（[data-spotlight]，由 PointerFX 设置 --sx/--sy + .is-lit） */
+/* Section spotlight ([data-spotlight]; PointerFX sets --sx/--sy + .is-lit) */
 [data-spotlight]::before {
   content: "";
   position: absolute;
@@ -459,7 +459,7 @@ body {
 }
 
 /* ============================================================
-   无障碍降级
+   Accessibility fallbacks
    ============================================================ */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

@@ -2,7 +2,7 @@
 
 import { useEffect } from "react";
 
-// 点击处生成一圈扩散的玻璃涟漪。
+// Spawn an expanding glass ripple at the click point.
 export default function ClickRipple() {
   useEffect(() => {
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;

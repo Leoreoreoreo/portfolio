@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   description: site.tagline,
 };
 
-// 首帧前设定主题，避免刷新时闪烁：读 localStorage → 回退系统偏好 → 默认深色。
+// Set the theme before first paint to avoid a flash on load: localStorage → system preference → dark.
 const themeInit = `(function(){var d=document.documentElement;try{d.classList.add('js');}catch(e){}try{var q=null;try{q=new URLSearchParams(location.search).get('theme');}catch(e){}var t=(q==='light'||q==='dark')?q:localStorage.getItem('theme');if(t!=='light'&&t!=='dark'){t=(window.matchMedia&&window.matchMedia('(prefers-color-scheme: light)').matches)?'light':'dark';}d.dataset.theme=t;}catch(e){d.dataset.theme='dark';}})();`;
 
 export default function RootLayout({

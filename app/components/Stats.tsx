@@ -8,7 +8,7 @@ const STATS = [
   { value: 5, suffix: "+ yrs", label: "production & dev" },
 ];
 
-// 滚动进入视口时，数字从 0 累加到目标值。
+// Count up from 0 to the target when scrolled into view.
 export default function Stats() {
   const ref = useRef<HTMLDivElement>(null);
   const [vals, setVals] = useState<number[]>(() => STATS.map(() => 0));
@@ -48,7 +48,7 @@ export default function Stats() {
       { threshold: 0.4 },
     );
     io.observe(el);
-    const t = window.setTimeout(run, 1500); // 兜底
+    const t = window.setTimeout(run, 1500); // fallback
 
     return () => {
       cancelAnimationFrame(raf);

@@ -18,7 +18,7 @@ export default function ThemeToggle() {
     try {
       localStorage.setItem("theme", next);
     } catch {
-      /* 隐私模式等：忽略 */
+      /* private mode etc.: ignore */
     }
   };
 

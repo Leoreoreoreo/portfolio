@@ -43,7 +43,7 @@ export default function PreviewModal({
       <div className="absolute inset-0 bg-black/55 backdrop-blur-md" onClick={onClose} />
 
       <div className="glass glass-strong liquid reveal relative flex h-full max-h-[860px] w-full max-w-[1180px] flex-col overflow-hidden rounded-[var(--radius-lg)]">
-        {/* 头部 */}
+        {/* Header */}
         <div className="flex items-center gap-3 border-b border-white/10 px-4 py-3">
           <div className="flex min-w-0 items-center gap-2">
             <span className="truncate font-medium">{project.title}</span>
@@ -92,7 +92,7 @@ export default function PreviewModal({
           </div>
         </div>
 
-        {/* 预览区 */}
+        {/* Preview area */}
         <div className="relative flex-1 overflow-hidden bg-[#0a1024]">
           {loading && (
             <div className="absolute inset-0 z-10 grid place-items-center text-[var(--fg-dim)]">

@@ -2,9 +2,9 @@
 
 import { useEffect } from "react";
 
-// 全局指针特效（用 data 属性声明，无需把服务端组件改成客户端）：
-//  - [data-magnetic]  元素吸向光标
-//  - [data-spotlight] 元素内出现跟随光标的柔光（设 --sx/--sy + .is-lit）
+// Global pointer effects (declared via data attributes, so server components stay server):
+//  - [data-magnetic]  element is attracted toward the cursor
+//  - [data-spotlight] a soft light follows the cursor inside the element (sets --sx/--sy + .is-lit)
 export default function PointerFX() {
   useEffect(() => {
     if (!window.matchMedia?.("(pointer: fine)").matches) return;

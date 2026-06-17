@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 
-// 元素滚动进入视口时淡入上浮。delay 用于卡片交错出现。
+// Fade and rise in when scrolled into view. `delay` staggers cards.
 export default function Reveal({
   children,
   delay = 0,
@@ -20,7 +20,7 @@ export default function Reveal({
   useEffect(() => {
     const el = ref.current;
     if (!el) return;
-    // 老浏览器无 IntersectionObserver：直接显示（不卡隐藏态）。
+    // No IntersectionObserver (old browsers): just show it (never stuck hidden).
     if (!("IntersectionObserver" in window)) {
       setShown(true);
       return;

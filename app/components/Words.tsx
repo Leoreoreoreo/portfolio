@@ -2,8 +2,8 @@
 
 import { useEffect, useRef, useState } from "react";
 
-// 逐字揭示：滚动进入视口时，标题文字一个个上浮淡入。
-// 渲染为 inline 的 <span>，外层标题（h2/h3 等）由调用方提供，保留语义。
+// Per-character reveal: characters rise and fade in when scrolled into view.
+// Renders an inline <span>; the heading element (h2/h3 etc.) is supplied by the caller to keep semantics.
 export default function Words({
   text,
   delay = 0,

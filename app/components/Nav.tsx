@@ -28,7 +28,7 @@ export default function Nav() {
     };
   }, []);
 
-  // scrollspy：高亮当前所在区块对应的导航项
+  // scrollspy: highlight the nav item for the section currently in view
   useEffect(() => {
     const ids = site.nav.map((n) => n.href.replace("#", ""));
     const els = ids
