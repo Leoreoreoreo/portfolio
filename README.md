@@ -1,36 +1,35 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Leo Zhang — Portfolio
 
-## Getting Started
+Personal portfolio site. Flat + Apple "Liquid Glass" aesthetic, blue accent, light/dark themes.
 
-First, run the development server:
+Built with **Next.js 16 (App Router) · React 19 · TypeScript · Tailwind CSS v4**.
+
+## Features
+
+- **Liquid glass** UI — SVG displacement refraction via `backdrop-filter`, crisp specular edges
+- **Light / dark** toggle — persisted to `localStorage`, no flash on load, follows system preference
+- **Adaptive project cards** — in-site `<iframe>` live preview when a `liveUrl` is set, otherwise a source link or a status note
+- **Dynamic background** — pointer/scroll parallax orbs + drifting particles
+- **Motion** — scroll reveals, nav scrollspy, animated gradient name, magnetic buttons
+- **Accessible** — respects `prefers-reduced-motion` / `prefers-reduced-transparency`; content stays visible without JS
+
+## Develop
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # production build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Customize
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `app/data/site.ts` — name, role, tagline, email, socials, nav
+- `app/data/projects.ts` — projects (title, description, tags, `repoUrl`, `liveUrl`, `image`)
+- Theme color — `--accent` in `app/globals.css`
+- Project cover images — `public/projects/`
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+To enable a project's **in-site live preview**, deploy it and set its `liveUrl` in `projects.ts` (the target must allow being embedded in an iframe — for your own apps, set `Content-Security-Policy: frame-ancestors`).
 
-## Learn More
+## Deploy
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Zero-config on [Vercel](https://vercel.com): import this repo → Deploy.
