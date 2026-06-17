@@ -38,14 +38,15 @@
   --fg-dim: rgba(11, 21, 48, 0.62);
   --fg-faint: rgba(11, 21, 48, 0.42);
 
-  --glass: rgba(255, 255, 255, 0.5);
-  --glass-strong: rgba(255, 255, 255, 0.68);
-  --glass-border: rgba(255, 255, 255, 0.75);
-  --glass-border-strong: rgba(255, 255, 255, 0.95);
-  --glass-highlight: rgba(255, 255, 255, 0.95);
+  /* more translucent + tinted edges → real frosted-glass feel on a light bg */
+  --glass: rgba(255, 255, 255, 0.36);
+  --glass-strong: rgba(255, 255, 255, 0.52);
+  --glass-border: rgba(36, 56, 120, 0.12);
+  --glass-border-strong: rgba(36, 56, 120, 0.22);
+  --glass-highlight: rgba(255, 255, 255, 0.9);
 
-  --shadow: 0 10px 40px -14px rgba(30, 50, 110, 0.28);
-  --shadow-lg: 0 30px 70px -24px rgba(30, 50, 110, 0.35);
+  --shadow: 0 14px 44px -16px rgba(30, 50, 110, 0.3);
+  --shadow-lg: 0 34px 80px -28px rgba(30, 50, 110, 0.4);
 }
 
 @theme inline {
@@ -104,13 +105,13 @@ body {
 
 [data-theme="light"] .bg-canvas {
   background:
-    radial-gradient(1100px 760px at 12% -8%, #cfe0ff 0%, transparent 58%),
-    radial-gradient(900px 680px at 102% 4%, #e6dbff 0%, transparent 52%),
+    radial-gradient(1100px 760px at 12% -8%, #c4d8ff 0%, transparent 58%),
+    radial-gradient(900px 680px at 102% 4%, #e0d0ff 0%, transparent 52%),
     linear-gradient(180deg, #eef3ff 0%, #f6f3ff 100%);
 }
-[data-theme="light"] .orb { opacity: 0.4; }
-[data-theme="light"] .orb-3 { opacity: 0.28; }
-[data-theme="light"] .orb-4 { opacity: 0.22; }
+[data-theme="light"] .orb { opacity: 0.48; }
+[data-theme="light"] .orb-3 { opacity: 0.34; }
+[data-theme="light"] .orb-4 { opacity: 0.28; }
 [data-theme="light"] .bg-grid {
   background-image:
     linear-gradient(rgba(20, 40, 100, 0.05) 1px, transparent 1px),

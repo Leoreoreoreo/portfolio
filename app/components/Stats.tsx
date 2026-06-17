@@ -5,7 +5,7 @@ import { useEffect, useRef, useState } from "react";
 const STATS = [
   { value: 600, suffix: "+", label: "audiobooks QC'd" },
   { value: 7500, suffix: "+", label: "hours of audio" },
-  { value: 5, suffix: "+ yrs", label: "production & dev" },
+  { value: 5, suffix: "+ yrs", label: "in production & dev" },
 ];
 
 // Count up from 0 to the target when scrolled into view.

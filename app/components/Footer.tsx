@@ -18,7 +18,7 @@ export default function Footer() {
 
         <div className="relative z-[1] flex flex-wrap items-center gap-3">
           <a href={`mailto:${site.email}`} data-magnetic="0.4" className="btn btn-primary">
-            {site.email}
+            Email me
           </a>
           {site.socials
             .filter((s) => s.label !== "Email")

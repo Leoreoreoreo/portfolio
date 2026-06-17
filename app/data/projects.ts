@@ -1,4 +1,4 @@
-export type Category = "web" | "automation" | "desktop";
+export type Category = "apps" | "automation";
 
 export interface Project {
   slug: string;
@@ -18,9 +18,8 @@ export interface Project {
 }
 
 export const categories: { key: Category; label: string; blurb: string }[] = [
-  { key: "web", label: "Web / Full-stack", blurb: "Blazor & .NET web apps" },
+  { key: "apps", label: "Apps & Full-stack", blurb: "web and desktop apps" },
   { key: "automation", label: "Automation / AI", blurb: "turning tedious work into tools" },
-  { key: "desktop", label: "Desktop / Tools", blurb: "cross-platform desktop apps" },
 ];
 
 export const projects: Project[] = [
@@ -31,7 +30,7 @@ export const projects: Project[] = [
     description:
       "Peer-to-peer marketplace for local produce — a 5-person Northcoders capstone built with Clean Architecture. I owned the Produce / User / Likes backend (controllers, services, repositories + tests), added role-based auth with BCrypt and a /health endpoint, and containerised the API and client with Docker Compose.",
     tags: ["Blazor WASM", ".NET 10", "ASP.NET Core", "Docker", "JWT"],
-    category: "web",
+    category: "apps",
     repoUrl: "https://github.com/khalosmoscato/VEGG.TABLE",
     accent: "#7c6bff",
     year: "2026",
@@ -43,9 +42,21 @@ export const projects: Project[] = [
     description:
       "Full-stack Blazor app: 6 reusable components sharing state via cascading parameters, consuming a 5-endpoint REST API backed by EF Core — full CRUD across front and back end.",
     tags: ["C# .NET 8", "Blazor", "ASP.NET Core", "EF Core"],
-    category: "web",
+    category: "apps",
     repoUrl: "https://github.com/Leoreoreoreo/cs-record-shop-front-end",
     accent: "#4f8cff",
+    year: "2026",
+  },
+  {
+    slug: "cleansweep",
+    image: "/projects/cleansweep.png",
+    title: "CleanSweep",
+    description:
+      "Cross-platform disk and memory cleaner for Windows & macOS. Built with .NET 10 + Avalonia and an MVVM architecture.",
+    tags: ["C# .NET 10", "Avalonia", "MVVM"],
+    category: "apps",
+    repoUrl: "https://github.com/Leoreoreoreo/CleanSweep",
+    accent: "#22d3ee",
     year: "2026",
   },
   {
@@ -83,17 +94,5 @@ export const projects: Project[] = [
     note: "Heavy Entertainment · internal tool",
     accent: "#7c6bff",
     year: "2023",
-  },
-  {
-    slug: "cleansweep",
-    image: "/projects/cleansweep.png",
-    title: "CleanSweep",
-    description:
-      "Cross-platform disk and memory cleaner for Windows & macOS. Built with .NET 10 + Avalonia and an MVVM architecture.",
-    tags: ["C# .NET 10", "Avalonia", "MVVM"],
-    category: "desktop",
-    repoUrl: "https://github.com/Leoreoreoreo/CleanSweep",
-    accent: "#22d3ee",
-    year: "2026",
   },
 ];
