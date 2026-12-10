@@ -1,9 +1,9 @@
 // Site config — edit here to change copy/links across the whole site.
 export const site = {
   name: "Leo Zhang",
-  role: "Software Engineer · C# / .NET · Python automation",
+  role: "Software Engineer · Workflow automation & internal tools · Discovery to live system",
   tagline:
-    "Five years in audiobook production taught me to make tedious, error-prone work reliable — so I automated it, then went all in on engineering, with AI as a development partner.",
+    "I work directly with the people who have the problem and deliver workflow automation and internal tools to a live system: first for my own audiobook team, then for a client. I build with AI coding agents and own the requirements, the decisions and the testing.",
   email: "jinluezhang@gmail.com",
   year: "2026",
   nav: [

@@ -24,6 +24,17 @@ export const categories: { key: Category; label: string; blurb: string }[] = [
 
 export const projects: Project[] = [
   {
+    slug: "club-management",
+    title: "After-School Club Management System",
+    description:
+      "Management system for a London after-school club, live since September 2026: bookings, daily registers, invoicing, bank-payment matching and parent/staff messaging for around 70 families. I ran discovery with the manager and finance lead and owned requirements, architecture, data-protection choices (per-role access rules in the database, UK/EU hosting) and releases. The code was written by AI coding agents under my direction; a second developer did roughly 20-25% of the build.",
+    tags: ["React 19", "TypeScript", "Supabase", "Postgres RLS", "Playwright"],
+    category: "apps",
+    note: "Client project · live · private repo",
+    accent: "#4f8cff",
+    year: "2026",
+  },
+  {
     slug: "vegg-table",
     image: "/projects/vegg-table.png",
     title: "VEGG.TABLE",
@@ -86,13 +97,13 @@ export const projects: Project[] = [
   {
     slug: "heavy-check",
     image: "/projects/heavy-check.png",
-    title: "Heavy Check",
+    title: "HeavyCheck",
     description:
-      "Audiobook QC workflow tool: orchestrates AWS Transcribe jobs, exports transcript documents and prepares script PDFs — the backbone of the QC process for roughly a year.",
-    tags: ["Python", "AWS S3", "AWS Transcribe"],
+      "Internal audiobook QC tool, used daily by my team: turns master audio into text with Whisper, lines it up with the script word by word and shows every difference on the real page with click-to-play audio. In a one-book comparison it produced about 4.5 times fewer wrong differences to dismiss than the cloud service it was built to replace. Its rule: never hide a possible real error. Built with AI coding agents under my direction.",
+    tags: ["Python", "FastAPI", "Whisper", "FFmpeg"],
     category: "automation",
     note: "Heavy Entertainment · internal tool",
     accent: "#7c6bff",
-    year: "2023",
+    year: "2026",
   },
 ];
